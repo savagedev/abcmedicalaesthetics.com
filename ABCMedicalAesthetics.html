@@ -1,0 +1,76 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>ABC Medical Aesthetics</title>
+<meta name="claude:search" content="One-page opening-soon website for a medical aesthetics practice in West Seattle: about, services, location, contact and an interest-list form. Simple white and black design with placeholder photos.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400&family=Montserrat:wght@300;400;500&display=swap">
+<style>
+/* Layout: announcement bar, simple nav, full-width photo hero, centred white sections, one split for Jane */
+:root{color-scheme:light;--bg:#fff;--soft:#f6f4f1;--ink:#111;--grey:#66615c;--line:#e4e0db;--brass:#9b6f57;--deep:#000;--on-deep:#fff;--mist:#fff;--sans:Montserrat,"Avenir Next",system-ui,sans-serif;--serif:"Cormorant Garamond",Garamond,Georgia,serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--ink);font:300 16px/1.8 var(--sans)}
+.w{max-width:1100px;margin:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.narrow{max-width:760px}a{color:inherit}:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+header .w{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:14px}
+.brand{text-decoration:none;text-align:center;line-height:1.2}.brand b{display:block;font:400 30px var(--serif);letter-spacing:.35em;margin-right:-.35em}.brand span{font-size:9px;letter-spacing:.3em;text-transform:uppercase}
+nav{display:flex;gap:30px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--grey)}nav a{text-decoration:none}
+@media (max-width:760px){nav{display:none}}
+.bar{background:var(--deep);color:var(--on-deep);text-align:center;font-size:13px;padding:10px 20px}
+.btn{display:inline-block;background:var(--deep);color:var(--on-deep);border:0;border-radius:4px;padding:14px 26px;font:500 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;cursor:pointer}
+.hero{position:relative;display:grid;min-height:560px;color:#fff;text-align:center}
+.hero>*{grid-area:1/1}.hero svg{position:absolute;inset:0;width:100%;height:100%}
+/* To use a real photo: replace the hero <svg> with <img src="hero.jpg" alt=""> */
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.shade{position:absolute;inset:0;background:#0006}.copy{position:relative;place-self:center;padding:80px 20px}
+.tag{position:absolute;right:16px;bottom:10px;font-size:12px}
+h1,h2,h3{font-weight:300;line-height:1.35;margin:0 0 .6em;text-wrap:balance}h1{font-size:clamp(30px,4.6vw,56px)}h2{font-size:clamp(25px,3vw,34px)}h3{font-size:18px;font-weight:500}
+p{margin:0 0 1.2em;max-width:62ch}
+section{padding-block:88px;scroll-margin-top:80px}.center{text-align:center}.center p{margin-inline:auto}
+.lead{font-size:clamp(19px,2.3vw,25px);line-height:1.7}
+.soft{background:var(--soft)}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:56px;align-items:center}.split>*{min-width:0}
+.ph{position:relative;margin:0;background:var(--line);aspect-ratio:4/5;overflow:hidden;border-radius:140px 8px 8px 8px}.ph svg{display:block;width:100%;height:100%}
+figcaption{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);white-space:nowrap;background:var(--bg);padding:2px 12px;font-size:12px}
+ul.svc{list-style:none;padding:0;margin:40px 0 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:0 48px;text-align:left}
+ul.svc li{border-top:1px solid var(--line);padding-top:22px}
+.small{font-size:13px;color:var(--grey)}
+dl{display:grid;grid-template-columns:auto auto;gap:6px 28px;justify-content:center;text-align:left}dt{font-weight:500}dd{margin:0;overflow-wrap:anywhere}
+details{border-top:1px solid var(--line);padding-block:16px}summary{cursor:pointer;font-weight:400}details p{margin:10px 0 0}
+form{display:grid;gap:16px;text-align:left}label{display:grid;gap:4px;font-size:13px}label.c{display:flex;gap:10px;align-items:flex-start;line-height:1.6}label.c input{margin-top:4px}
+input:not([type=checkbox]),select{width:100%;min-width:0;font:inherit;font-size:16px;padding:11px 12px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink)}
+footer{background:var(--deep);color:var(--on-deep);font-size:12px}footer .w{padding-block:36px;display:flex;flex-wrap:wrap;gap:14px 32px;justify-content:space-between}
+.legal{padding-block:40px 80px;min-height:60vh}.draft{border:1px dashed var(--brass);padding:12px 16px}
+</style>
+<header><div class="w"><a class="brand" href="#top"><b>ABC</b><span>Medical Aesthetics</span></a><nav aria-label="Main"><a href="#about">About</a><a href="#services">Services</a><a href="#visit">Location</a><a href="#faq">FAQ</a></nav><a class="btn" href="#contact">Join the list</a></div></header>
+<main id="home">
+<div class="bar">Opening soon in West Seattle</div>
+<div id="top" class="hero"><svg viewBox="0 0 1600 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="1600" height="700" fill="#8d857c"/><g fill="#b9c0b4"><rect x="520" y="40" width="300" height="420"/><rect x="850" y="40" width="300" height="420"/></g><rect y="520" width="1600" height="180" fill="#5c5046"/><g fill="#d8d0c5"><rect x="80" y="400" width="380" height="130" rx="30"/><rect x="60" y="360" width="80" height="170" rx="30"/></g><g fill="#3f3831"><rect x="1250" y="370" width="300" height="260"/><path d="M640 330q60-50 110 0l30 130 190 40v60H660z"/><rect x="770" y="560" width="40" height="90"/></g></svg><div class="shade"></div><div class="copy"><h1>Look like yourself.<br>Well rested.</h1><a class="btn" href="#contact">Join the opening list</a></div><span class="tag">Placeholder photo</span></div>
+<section class="w narrow center"><p class="lead">ABC Medical Aesthetics is a new, one-provider practice in West Seattle, built around unhurried appointments, honest advice and natural-looking results.</p></section>
+<div class="soft"><section id="about" class="w split"><figure class="ph " role="img" aria-label="Placeholder: Portrait of Jane Doe"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="200" cy="190" r="68" fill="#bdb3a8"/><path d="M60 500C65 360 120 290 200 290S335 360 340 500Z" fill="#bdb3a8"/></svg><figcaption>Portrait of Jane Doe</figcaption></figure><div><h2>Meet Jane Doe</h2><p class="small">[Credentials and license type]</p><p>Jane is the practice’s provider and injector, so your consultation and treatment are with the same person.</p><p>She takes a conservative, step-by-step approach: study the whole face, change things gradually and say when waiting is the better choice.</p><p>[Add training, years of experience and a personal note.]</p></div></section></div>
+<section id="services" class="w center"><h2>Services</h2><p>Every plan begins with an evaluation.</p><ul class="svc"><li><h3>Consultation</h3><p>Every visit starts here. We talk about your goals and history, then agree on a plan.</p></li><li><h3>Botox &amp; Dysport</h3><p>Temporarily soften expression lines, such as frown lines and crow’s feet.</p></li><li><h3>Hyaluronic acid filler</h3><p>Restores volume and refines contour in areas such as cheeks and lips. Results are temporary.</p></li><li><h3>Sculptra</h3><p>Injectable poly-L-lactic acid that helps your skin build collagen gradually.</p></li><li><h3>Filler dissolving</h3><p>Elective hyaluronidase treatment to reduce or remove hyaluronic acid filler.</p></li><li><h3>Follow-up care</h3><p>Check-ins after treatment, including minor neuromodulator adjustments when appropriate.</p></li></ul><p class="small">Individual results vary, and every procedure carries risks that we review with you beforehand.</p></section>
+<div class="soft"><section id="visit" class="w center"><h2>Visit us</h2><dl><dt>Area</dt><dd>West Seattle, WA</dd><dt>Address</dt><dd>To be announced</dd><dt>Hours</dt><dd>To be announced</dd><dt>Phone</dt><dd>(206) 555-0100</dd><dt>Email</dt><dd>hello@example.com</dd></dl></section></div>
+<section id="faq" class="w narrow"><h2>Questions before we open</h2><details><summary>When do you open?</summary><p>We haven’t announced a date yet. People on the opening list will hear first.</p></details><details><summary>Does joining the list book an appointment?</summary><p>No. It lets us contact you when booking opens.</p></details><details><summary>Do I need a consultation first?</summary><p>Yes. Every plan starts with an evaluation.</p></details><details><summary>Where will you be?</summary><p>In West Seattle. We’ll share the address before opening.</p></details></section>
+<div class="soft"><section id="contact" class="w narrow center"><h2>Be first to book</h2><p>Leave your details and we’ll contact you when appointments open. Please don’t send medical history or photos.</p><form id="lead"><label>Name<input id="n" name="name" autocomplete="name" required></label><label>Email<input id="e" name="email" type="email" autocomplete="email" required></label><label>Phone (optional)<input id="p" name="phone" type="tel" autocomplete="tel"></label><label>I’m interested in<select id="s" name="interest"><option>A consultation</option><option>Botox or Dysport</option><option>Hyaluronic acid filler</option><option>Sculptra</option><option>Filler dissolving</option><option>Not sure yet</option></select></label>
+<label class="c"><input type="checkbox" id="c1" name="health_consent" required><span>I consent to ABC Medical Aesthetics collecting my service interest to respond to me, as described in the <a href="#health-data">Consumer Health Data Privacy Policy</a>.</span></label>
+<label class="c"><input type="checkbox" id="c2" name="marketing_consent"><span>Email me news and opening offers (optional).</span></label>
+<button class="btn" type="submit">Join the list</button><p id="msg" role="status" style="margin:0"></p></form></section></div>
+</main>
+<main id="health-data" class="w legal" hidden><p><a href="#top">← Back to home</a></p><h1>Consumer Health Data Privacy Policy</h1><p class="draft">Draft for attorney review before launch. Bracketed items need your details.</p>
+<h3>What we collect and why</h3><p>The service you say you’re interested in, linked to your name and contact details, so we can respond to your request.</p><h3>Where it comes from</h3><p>You, through the form on this site.</p><h3>What we share</h3><p>We do not sell it. [Form, email and hosting providers] process it on our behalf. [List any other sharing, the categories shared and any affiliates.]</p>
+<h3>Your rights</h3><p>You can ask to confirm and access your data, get a list of who received it, withdraw consent or have it deleted. Email [privacy email]. If we decline a request, you may appeal by replying to our decision. If the appeal is denied, you can contact the Washington Attorney General.</p></main>
+<main id="privacy" class="w legal" hidden><p><a href="#top">← Back to home</a></p><h1>Privacy policy</h1><p class="draft">Placeholder. Add your general privacy policy and website terms here before launch.</p></main>
+<footer><div class="w"><span>© 2027 ABC Medical Aesthetics · West Seattle, WA</span><a href="#privacy">Privacy policy</a><a href="#health-data">Consumer Health Data Privacy Policy</a></div></footer>
+<script>
+const ENDPOINT=""; // paste your form service URL here to receive leads
+const f=document.getElementById('lead'),m=document.getElementById('msg');
+f.addEventListener('submit',async ev=>{ev.preventDefault();
+ if(!ENDPOINT){m.textContent="Preview only: this form isn't connected yet, so nothing was sent.";return}
+ try{const r=await fetch(ENDPOINT,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});if(!r.ok)throw 0;f.reset();m.textContent="Thank you. We'll be in touch."}
+ catch(x){m.textContent="That didn't send. Please try again or email us."}});
+function route(){const h=location.hash.slice(1),v=(h==='privacy'||h==='health-data')?h:'home';
+ document.querySelectorAll('main').forEach(x=>x.hidden=x.id!==v);
+ if(v!=='home')scrollTo(0,0);else if(h)document.getElementById(h)?.scrollIntoView()}
+addEventListener('hashchange',route);route();
+</script>
+</body></html>
